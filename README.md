@@ -17,7 +17,7 @@ and not a real result.
   person.
 - Odd column names, images or merged cells can leave the result incomplete. The page tells you how many
   rows it dropped rather than quietly counting them.
-- Nothing is saved and nothing is sent. Close the page and the data is gone.
+- Nothing is saved and nothing is sent. Close the page and the data is gone. That one is a fact about the file rather than a promise: checked on 24 December 2026, the page makes no network request, has no form action, and touches neither localStorage nor a cookie.
 - There are no automated tests. It is one HTML file, and the only check is opening it and pasting the
   sample rows.
 
